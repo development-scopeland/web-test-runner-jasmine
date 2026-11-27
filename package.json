@@ -25,8 +25,7 @@
     "clean": "rm -rf ./dist",
     "test": "web-test-runner --coverage",
     "build": "tsc --project ./tsconfig.lib.json && node ./esbuild.mjs",
-    "release": "cd ./dist && pnpm publish --access public",
-    "postinstall": "npm run build"
+    "release": "cd ./dist && pnpm publish --access public"
   },
   "repository": {
     "type": "git",
